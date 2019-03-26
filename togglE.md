@@ -1,5 +1,5 @@
 Welcome to the togglE wiki!
--  [**Project Plan**](dummy) (Project Leader) 
+-  [**Project Definition**](dummy) (Project Leader) 
 -  [**Vision**](dummy) (Product Owner)
 -  [**Project Requirements**](dummy) (Product Owner)
 -  [**Archtitecture** ](dummt) (Architect)
