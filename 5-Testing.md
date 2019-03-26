@@ -1,2 +1,2 @@
 # Testing
-Here Will be described how to test the code.
+Here will be described how to test the code.
