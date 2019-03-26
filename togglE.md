@@ -1,7 +1,7 @@
 Welcome to the togglE wiki!
-- **Project Plan** (Project Leader) [LINK](dummy)
-- **Vision** (Product Owner) [LINK](dummy)
-- **Project Requirements** (Product Owner) [LINK](dummy)
-- **Archtitecture** (Architect) [LINK](dummt)
-- **Design-Development-Implementation-Operation** (Development Leader) [LINK](dummy)
-- **Testing** (Tester) [LINK](dummy)
+-  [**Project Plan**](dummy) (Project Leader) 
+-  [**Vision**](dummy) (Product Owner)
+-  [**Project Requirements**](dummy) (Product Owner)
+-  [**Archtitecture** ](dummt) (Architect)
+-  [**Design-Development-Implementation-Operation**](dummy) (Development Leader)
+-  [**Testing**](dummy) (Tester)
