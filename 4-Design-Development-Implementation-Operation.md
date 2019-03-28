@@ -1,6 +1,6 @@
 # How to develop
 
-## toggle
+## toggle-api
 
 ### IDEA
 IntelliJ will be the primary IDEA used in the project.
