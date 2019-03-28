@@ -1,25 +1,13 @@
-# Design-Development-Implementation-Operation
+# How to develop
 
-Innan design av källkoden börjar så är det bra att fundera på hur ansvars- och arbetsfördelning mellan de olika utvecklarna kan se ut. Önskan är att ha separerade kod-moduler (liten koppling mellan moduler och hög inkapsling) som kan utvecklas och testas var för sig.
+## toggle
 
-Det kan vara bra att lägga upp en tänkt ansvarsfördelning på GitHub:ens wiki så att teamet kan se vad andra ansvarar för.
+### IDEA
+IntelliJ will be the primary IDEA used in the project.
 
-Ansvarsfördelning skall/bör utnyttja strukturen i den valda Arkitekturen men också passa för en kommande design av koden.
+The character encoding is UTF-8.
 
-Se filmen, samla projektgruppen och gör samma sak tillsammans (eller var och en för sig).
+Java version 10.
 
-## Development
-How to develop the product
+The Google codestyle for Java will be used. [Found Here](https://github.com/mannils23/toggle/blob/master/wiki-files/codestyle.xml)
 
-The framework used is MinGW: [LINK](http://www.mingw.org/)
-
-### Code Responsibilities
-Which person does what
-
-### Dependencies
-![Dependencies](https://github.com/mannils23/II1302_gitlab/blob/master/Wiki-files/dependencies-example.png)
-### File Structure
-![File Structure](https://github.com/mannils23/II1302_gitlab/blob/master/Wiki-files/file-structure-example.png)
-
-### Operation
-How to setup and run
