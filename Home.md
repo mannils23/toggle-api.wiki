@@ -1,4 +1,4 @@
-Welcome to the togglE wiki!
+# Welcome to the togglE wiki!
 
 ## Project Roles and Responsibilities:
 
