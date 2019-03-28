@@ -20,4 +20,4 @@ Welcome to the togglE wiki!
 -  [**Project Requirements**](dummy) (Customer Requirements)
 -  [**Archtitecture** ](dummt) (Architect)
 -  [**Design-Development-Implementation-Operation**](https://github.com/mannils23/toggle-api/wiki/4-Design-Development-Implementation-Operation) (Development Leader)
--  [**Testing**](dummy) (Tester)
+-  [**Testing**](https://github.com/mannils23/toggle-api/wiki/5-Testing) (Tester)
