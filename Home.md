@@ -9,8 +9,6 @@
 **Development Leader** - Marcus  
 **Architect** - Jinlei  
 **Customer Requirements** - Jinlei  
-**Working Environment** - Marcus  
-**Sustainability** - Gustav  
 
 
 ## **Wiki Pages**
