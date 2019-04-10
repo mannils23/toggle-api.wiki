@@ -21,6 +21,12 @@ The Google codestyle for Java will be used. [Found Here](https://github.com/mann
 
 Instructions for importing codestyle. [Found Here](https://github.com/HPI-Information-Systems/Metanome/wiki/Installing-the-google-styleguide-settings-in-intellij-and-eclipse).
 
+### Setup
+To setup the project:
+1. Import a project as Maven-project in the IDEA.
+2. When asked for "project directory", select the folder where the .pom file is located.
+3. Complete the import.
+
 ## toggle-ui
 
 
