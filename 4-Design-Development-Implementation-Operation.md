@@ -1,10 +1,10 @@
 # How to develop
 
-## toggle-api
+## [toggle-api](https://github.com/mannils23/toggle-api/)
 
 Written in **JavaScript**
 
-## toggle-io
+## [toggle-io](https://github.com/mannils23/toggle-io/)
 
 Written in **JAVA**
 
@@ -34,6 +34,7 @@ Class diagram of toggle-io can be found [HERE](https://www.lucidchart.com/invita
 ### Code Responsibilities
 **Work is divided like so:**
 ![class diagram with responsibilities](https://github.com/mannils23/toggle-api/blob/master/wiki-files/toggle-io%20code%20responsibilities.png)
-## toggle-ui
+
+## [toggle-ui](https://github.com/mannils23/toggle-ui/)
 
 
