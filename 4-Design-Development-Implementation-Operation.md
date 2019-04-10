@@ -27,6 +27,13 @@ To setup the project:
 2. When asked for "project directory", select the folder where the .pom file is located.
 3. Complete the import.
 
+### Architecture
+
+Class diagram of toggle-io can be found [HERE](https://www.lucidchart.com/invitations/accept/0410c466-e358-410b-b92a-2ff5d6a5a2e5)
+
+### Code Responsibilities
+**Work is divided like so:**
+![class diagram with responsibilities](https://github.com/mannils23/toggle-api/blob/master/wiki-files/toggle-io%20code%20responsibilities.png)
 ## toggle-ui
 
 
