@@ -15,6 +15,6 @@
 
 -  [**Project Definition**](https://docs.google.com/document/d/1cnCzLIy9WrSgREmZzflTXv7WP39-TFVTk17yTlXMOTs/edit?usp=sharing) (Project Leader) 
 -  [**Vision**](https://github.com/mannils23/toggle-api/wiki/2-Vision) (Customer Requirements)
--  [**Archtitecture** ](dummt) (Architect)
+-  [**Archtitecture** ](https://github.com/mannils23/toggle-api/wiki/3-Architecture) (Architect)
 -  [**Design-Development-Implementation-Operation**](https://github.com/mannils23/toggle-api/wiki/4-Design-Development-Implementation-Operation) (Development Leader)
 -  [**Testing**](https://github.com/mannils23/toggle-api/wiki/5-Testing) (Tester)
