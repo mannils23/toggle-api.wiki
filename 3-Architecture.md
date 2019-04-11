@@ -1,8 +1,8 @@
 # Architecture
-
-## togglE Concept Model
-
+### togglE Concept Model
 ![conecpt model](https://github.com/mannils23/toggle/blob/master/wiki-files/togglE%20Conceptual%20Model.png)
+### togglE concept System Sequence Diagram
+![concept ssd](https://github.com/mannils23/toggle-api/blob/master/wiki-files/concept%20ssd.png)
 
 ## toggle-io
 ### Class Diagram
