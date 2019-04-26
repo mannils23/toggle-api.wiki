@@ -1,8 +1,11 @@
 # Architecture
-### togglE Concept Model
-![conecpt model](https://github.com/mannils23/toggle/blob/master/wiki-files/togglE%20Conceptual%20Model.png)
-### togglE concept System Sequence Diagram
-![concept ssd](https://github.com/mannils23/toggle-api/blob/master/wiki-files/concept%20ssd.png)
+
+
+### toggle Concept Model
+[Concept Model](https://www.lucidchart.com/invitations/accept/73440d16-78bf-4782-8687-fcc1cf1ad7bb)
+
+### toggle concept Flow Chart
+[Concept Flow Chart](https://www.lucidchart.com/invitations/accept/2c1e52b7-2c0e-4970-98dd-4b606dd5f7b4)
 
 ## toggle-io
 ### Class Diagram
@@ -11,6 +14,6 @@
 
 ## toggle-api
 ### Flow Chart
-[Link to flow chart](https://www.lucidchart.com/invitations/accept/4b15c5f1-85ff-4033-bbe8-4efe171f70fd)
+[Link to Flow Chart](https://www.lucidchart.com/invitations/accept/28353c0c-ca7a-46c3-b645-247e740bcd59)
 
 ## toggle-ui
